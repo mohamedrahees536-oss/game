@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity RPS - Rock Paper Scissors</title>
+    <link rel="stylesheet" href="game.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Infinity RPS</h1>
+            <div class="scoreboard">
+                <div class="score-card">
+                    <span class="label">PLAYER</span>
+                    <span id="player-score" class="score">0</span>
+                </div>
+                <div class="divider">:</div>
+                <div class="score-card">
+                    <span class="label">COMPUTER</span>
+                    <span id="computer-score" class="score">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-arena">
+            <div class="battleground">
+                <div class="choice-display player-choice" id="player-choice-display">
+                    <div class="icon-placeholder">?</div>
+                    <p>Player Pick</p>
+                </div>
+                <div class="vs">VS</div>
+                <div class="choice-display computer-choice" id="computer-choice-display">
+                    <div class="icon-placeholder">?</div>
+                    <p>Computer Pick</p>
+                </div>
+            </div>
+
+            <div class="result-box" id="result-box">
+                <h2 id="result-text">Choose your weapon!</h2>
+            </div>
+        </main>
+
+        <footer class="controls">
+            <button class="choice-btn" data-choice="rock">
+                <span class="icon">🪨</span>
+                <span class="text">Rock</span>
+            </button>
+            <button class="choice-btn" data-choice="paper">
+                <span class="icon">📄</span>
+                <span class="text">Paper</span>
+            </button>
+            <button class="choice-btn" data-choice="scissors">
+                <span class="icon">✂️</span>
+                <span class="text">Scissors</span>
+            </button>
+        </footer>
+
+        <button class="reset-btn" id="reset-game">Reset Game</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
